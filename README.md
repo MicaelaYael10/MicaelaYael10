@@ -19,7 +19,11 @@ class Micaela:
         self.tools = ["Git", "Linux", "Nmap", "Wireshark", "VS Code"]
         self.likes = ["design", "matcha", "music", "code", "tech"]
 ```
-
++ [OK] connecting to MicaelaYael10...
++ [OK] pink mode ............ enabled
++ [OK] matcha level ......... full
+- [!!] warning: too much creativity detected
+  
 ### 🛠️ Tech Stack
 <p align="center">
   <img src="https://skillicons.dev/icons?i=figma,html,css,js,python,git,linux,vscode&theme=dark" alt="Figma, HTML, CSS, JavaScript, Python, Git, Linux, VS Code">
