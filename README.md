@@ -3,6 +3,13 @@
 <h1 align="center">🌸 Micaela Yael Mamani 🌸</h1>
 <h3 align="center">Frontend Designer · Wireless Networks · Cybersecurity</h3>
 
+```diff
++ [OK] connecting to MicaelaYael10...
++ [OK] pink mode ............ enabled
++ [OK] matcha level ......... full
+- [!!] warning: too much creativity detected
+```
+
 ```bash
 micaela@pink-hacker:~$ whoami
 MicaelaYael10
@@ -20,12 +27,7 @@ class Micaela:
         self.likes = ["design", "matcha", "music", "code", "tech"]
 ```
 
-```diff
-+ [OK] connecting to MicaelaYael10...
-+ [OK] pink mode ............ enabled
-+ [OK] matcha level ......... full
-- [!!] warning: too much creativity detected
-```
+
 
   
 ### 🛠️ Tech Stack
