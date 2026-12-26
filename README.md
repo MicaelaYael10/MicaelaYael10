@@ -39,7 +39,7 @@ class Micaela:
   <a href="https://github.com/MicaelaYael10"><img src="https://img.shields.io/badge/GitHub-MicaelaYael10-ff4fb8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub de MicaelaYael10"></a>
 </p>
 
-### 🎀 $ ls ./design_and_code
+### 🎀 $ design and code
 <p align="center">
   <img src="https://img.shields.io/badge/Figma-ff4fb8?style=for-the-badge&labelColor=1d0815&logo=figma&logoColor=ff9fd6" alt="Figma">
   <img src="https://img.shields.io/badge/HTML5-ff4fb8?style=for-the-badge&labelColor=1d0815&logo=html5&logoColor=ff9fd6" alt="HTML5">
@@ -50,7 +50,7 @@ class Micaela:
   <img src="https://img.shields.io/badge/Python-ff4fb8?style=for-the-badge&labelColor=1d0815&logo=python&logoColor=ff9fd6" alt="Python">
 </p>
 
-### 🔐 $ ls ./networks_and_security
+### 🔐 $ networks and security
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-ff4fb8?style=for-the-badge&labelColor=1d0815&logo=linux&logoColor=ff9fd6" alt="Linux">
   <img src="https://img.shields.io/badge/Nmap-ff4fb8?style=for-the-badge&labelColor=1d0815" alt="Nmap">
