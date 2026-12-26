@@ -38,6 +38,7 @@ class Micaela:
 <p align="center">
   <a href="https://github.com/MicaelaYael10"><img src="https://img.shields.io/badge/GitHub-MicaelaYael10-ff4fb8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub de MicaelaYael10"></a>
 </p>
+
 ### 🎀 Diseño y programación
 <p align="center"><img src="https://skillicons.dev/icons?i=figma,html,css,js,ts,vue,py&theme=dark" alt="figma,html,css,js,ts,vue,py"></p>
 
