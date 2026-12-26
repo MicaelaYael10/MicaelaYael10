@@ -88,11 +88,11 @@ Powered by matcha, music and curiosity. 🍵
 ```
 </details>
 
-### 💗 $ tail -f activity.log
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MicaelaYael10&bg_color=00000000&color=ff6fc4&line=ff4fb8&point=ffaedb&area=true&hide_border=true" alt="Actividad de Micaela en GitHub" width="100%">
-</p>
+### 💗 Mi actividad en GitHub
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MicaelaYael10&bg_color=00000000&color=ff6fc4&line=ff4fb8&point=ffaedb&area=true&hide_border=true" alt="Actividad de Micaela en GitHub" width="100%">
+</p>
 
 
 ```js
