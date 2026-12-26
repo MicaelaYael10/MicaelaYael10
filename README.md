@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Retrato en código y perfil de Micaela Yael Mamani" width="100%"></p>
+<p align="center"><img src="BANNER.svg" alt="Retrato en código y perfil de Micaela Yael Mamani" width="100%"></p>
 
 <h1 align="center">🌸 Micaela Yael Mamani 🌸</h1>
 <h3 align="center">Frontend Designer · Wireless Networks · Cybersecurity</h3>
