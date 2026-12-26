@@ -50,12 +50,10 @@ class Micaela:
   <img src="https://skillicons.dev/icons?i=linux,git,vscode&theme=dark" alt="Linux, Git, VS Code">
 </p>
 <p align="center">
-  <img src="icons/cisco.svg" width="48" alt="Cisco">
-  <img src="icons/mikrotik.svg" width="48" alt="MikroTik">
-  <img src="icons/ubiquiti.svg" width="48" alt="Ubiquiti">
-  <img src="icons/ruckus.svg" width="48" alt="Ruckus">
-  <img src="icons/wireshark.svg" width="48" alt="Wireshark">
-  <img src="icons/nmap.svg" width="48" alt="Nmap">
+  <img src="https://img.shields.io/badge/Linux-ff4fb8?style=for-the-badge&labelColor=1d0815&logo=linux&logoColor=ff9fd6" alt="Linux">
+  <img src="https://img.shields.io/badge/Nmap-ff4fb8?style=for-the-badge&labelColor=1d0815" alt="Nmap">
+  <img src="https://img.shields.io/badge/Wireshark-ff4fb8?style=for-the-badge&labelColor=1d0815&logo=wireshark&logoColor=ff9fd6" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Git-ff4fb8?style=for-the-badge&labelColor=1d0815&logo=git&logoColor=ff9fd6" alt="Git">
 </p>
 
 ### 🛰️ show skill map
