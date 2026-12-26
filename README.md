@@ -95,5 +95,3 @@ Powered by matcha, music and curiosity. 🍵
 ```js
 console.log("> Thanks for visiting my profile ♥");
 ```
-### 💗 My Activity
-
