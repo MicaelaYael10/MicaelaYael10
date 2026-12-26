@@ -10,14 +10,6 @@
 - [!!] warning: too much creativity detected
 ```
 
-```bash
-micaela@pink-hacker:~$ whoami
-MicaelaYael10
-
-micaela@pink-hacker:~$ cat mission.txt
-"Design beautiful interfaces, secure every network."
-```
-
 ```python
 class Micaela:
     def __init__(self):
@@ -27,6 +19,13 @@ class Micaela:
         self.likes = ["design", "matcha", "music", "code", "tech"]
 ```
 
+```bash
+micaela@pink-hacker:~$ whoami
+MicaelaYael10
+
+micaela@pink-hacker:~$ cat mission.txt
+"Design beautiful interfaces, secure every network."
+```
 
 
   
