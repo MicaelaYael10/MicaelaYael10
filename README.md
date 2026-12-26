@@ -32,3 +32,7 @@ class Micaela:
 ```js
 console.log("> Thanks for visiting my profile ♥");
 ```
+### 💗 My Activity
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MicaelaYael10&bg_color=0d0710&color=ffd1ec&line=ff4fb8&point=ffffff&area=true&hide_border=true" alt="Actividad de Micaela en rosa" width="100%">
+</p>
